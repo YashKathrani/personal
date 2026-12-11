@@ -213,8 +213,12 @@
 
             </div>
 
-            <div class="profile-photo">
-                <img src="profile.png" alt="Yash Kathrani">
+            <div class="hero-visual">
+                <div class="hero-stage">
+                    <img src="humanoid-hero.webp" alt="Render of a humanoid robot" class="hero-image" width="1050" height="1011">
+                    <span class="hero-visor" aria-hidden="true"></span>
+                    <span class="hero-scan" aria-hidden="true"></span>
+                </div>
             </div>
         </div>
     </section>
@@ -279,71 +283,6 @@
 
             <div class="featured-projects">
 
-                <!-- VEX Robotics Robot -->
-                <article class="project-featured">
-                    <div class="pf-image pf-image-dual">
-                        <figure>
-                            <img src="VEXPhysicalRobot.png" alt="Physical VEX competition robot">
-                            <figcaption>Physical</figcaption>
-                        </figure>
-                        <figure>
-                            <img src="VEXRobotCAD.png" alt="VEX robot Fusion 360 CAD model">
-                            <figcaption>CAD</figcaption>
-                        </figure>
-                    </div>
-                    <div class="pf-body">
-                        <div class="pf-header">
-                            <h3>VEX Robotics Robot</h3>
-                            <span class="award">World Championship Qualifier</span>
-                        </div>
-                        <p class="pf-tagline">As team captain, I led the design and code for this competition robot, taking it from Fusion 360 CAD to a VEX Worlds qualification.</p>
-                        <div class="tech">
-                            <span>Competition Robotics</span>
-                            <span>CAD</span>
-                            <span>Mechanical Design</span>
-                            <span>Controls</span>
-                        </div>
-                        <details class="case-study-full">
-                            <summary>View Case Study</summary>
-                            <div class="case-content">
-                                <h4>Challenge</h4>
-                                <p>VEX's 2024-25 "High Stakes" season: score rings on stakes (up to 3 points each) and climb a central ladder structure (up to 12 points) on a 12x12ft field, inside an 18x18x18in robot size limit.</p>
-
-                                <h4>Design</h4>
-                                <p>As team captain of Team 19359A, I led the mechanical design and directed the robot's programming, working with our team to brainstorm scoring mechanisms including an over-under flex-wheel intake, hook- and hood-style mobile-goal scoring, and a first-class-lever clamp to grab mobile goals from the field edge, targeting roughly 450 RPM through a 36-48 tooth drivetrain ratio for a ~10in wide base.</p>
-
-                                <h4>CAD</h4>
-                                <p>Modeled the full robot in Fusion 360 subsystem by subsystem: drive base, clamp, wall risers, a two-stage intake, a wall-stake scoring mechanism, and a climbing mechanism, each iterated through multiple CAD revisions (the clamp alone went through a V1 and V2) before being built.</p>
-
-                                <h4>Build</h4>
-                                <p>Manufactured and assembled each subsystem in sequence, including a ratchet mechanism for the climb, integrating them into a complete competition robot.</p>
-
-                                <h4>Controls</h4>
-                                <p>I led development of the control software: programmed in C++ on the PROS framework with the LemLib motion library, tuning PID control for autonomous movement and driver-assist macros.</p>
-
-                                <h4>Testing & Iteration</h4>
-                                <p>Built and refined multiple autonomous routes (a solo autonomous win-point route, positive- and negative-side routes, a goal-rush route, elimination routes, and a dedicated skills route), developed a custom route-visualization tool to plan paths, and logged technical difficulties and fixes after every competition.</p>
-
-                                <h4>Competition</h4>
-                                <p>Competed through a full season of qualifiers and skills events and qualified for the VEX Robotics World Championship.</p>
-
-                                <h4>Tech Stack</h4>
-                                <div class="tech">
-                                    <span>Fusion 360</span>
-                                    <span>CAD</span>
-                                    <span>C++</span>
-                                    <span>PROS</span>
-                                    <span>LemLib</span>
-                                    <span>PID Control</span>
-                                    <span>Mechanism Design</span>
-                                </div>
-
-                                <a href="https://docs.google.com/presentation/d/19EcCUgFpA95tMllOOGASNbaDIuFwBJ5kLb9Xe44t_QE/edit" target="_blank" class="notebook-link">Engineering Notebook ↗</a>
-                            </div>
-                        </details>
-                    </div>
-                </article>
-
                 <!-- FTC Robotics Robot -->
                 <article class="project-featured">
                     <div class="pf-image pf-image-dual">
@@ -358,7 +297,7 @@
                     </div>
                     <div class="pf-body">
                         <div class="pf-header">
-                            <h3>FTC Robotics Robot</h3>
+                            <h3>Competition Robotics Robot</h3>
                             <span class="award">Tournament Champion · State Qualifier</span>
                         </div>
                         <p class="pf-tagline">As team captain, I led the design and code for this CNC-machined FTC robot, built around a 4-stage linear-slide scoring arm.</p>
@@ -645,6 +584,27 @@
             <h2 class="section-title">More Projects</h2>
             <p class="projects-intro">Additional builds spanning hackathons, embedded devices, and computer vision.</p>
             <div class="more-projects-grid">
+                <article class="project-earlier">
+                    <div class="pe-image"><img src="VEXPhysicalRobot.png" alt="VEX Robotics competition robot"></div>
+                    <div class="pe-body">
+                        <h5>VEX Robotics Robot <span class="award">World Championship Qualifier</span></h5>
+                        <p>As team captain, I led the design and code for this competition robot, taking it from Fusion 360 CAD to a VEX Worlds qualification.</p>
+                        <div class="tech"><span>Fusion 360</span><span>C++</span><span>PID Control</span><span>Competition Robotics</span></div>
+                        <details class="case-study-full">
+                            <summary>View Case Study</summary>
+                            <div class="case-content">
+                                <h4>Challenge</h4>
+                                <p>VEX's 2024-25 "High Stakes" season: score rings on stakes and climb a central ladder on a 12x12ft field, inside an 18x18x18in robot size limit.</p>
+                                <h4>Approach</h4>
+                                <p>As team captain of Team 19359A, I led the mechanical design and directed the programming. Modeled the full robot in Fusion 360 subsystem by subsystem (drive base, clamp, two-stage intake, wall-stake scoring, and climb), then built each one. Programmed in C++ on PROS with the LemLib motion library, tuning PID control for autonomous movement, and built multiple autonomous routes plus a custom route-visualization tool.</p>
+                                <h4>Result</h4>
+                                <p>Competed through a full season of qualifiers and skills events and qualified for the VEX Robotics World Championship.</p>
+                            </div>
+                        </details>
+                        <a href="https://docs.google.com/presentation/d/19EcCUgFpA95tMllOOGASNbaDIuFwBJ5kLb9Xe44t_QE/edit" target="_blank" class="project-link">Engineering Notebook ↗</a>
+                    </div>
+                </article>
+
                 <article class="project-earlier">
                     <div class="pe-image"><img src="rosettamd-01.jpg" alt="RosettaMD handheld medical translation device"></div>
                     <div class="pe-body">
