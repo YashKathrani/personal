@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,400..600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261213">
+    <link rel="stylesheet" href="style.css?v=20261222">
 </head>
 <body>
     <svg style="display:none" aria-hidden="true">
@@ -214,10 +214,31 @@
             </div>
 
             <div class="hero-visual">
-                <div class="hero-stage">
-                    <img src="humanoid-hero.webp" alt="Render of a humanoid robot" class="hero-image" width="1050" height="1011">
-                    <span class="hero-visor" aria-hidden="true"></span>
-                    <span class="hero-scan" aria-hidden="true"></span>
+                <div class="hero-screen">
+                    <div class="hero-stage">
+                        <img src="humanoid-hero.webp" alt="Render of a humanoid robot" class="hero-image" width="1050" height="1011">
+                        <span class="hero-visor" aria-hidden="true"></span>
+                        <span class="hero-scan" aria-hidden="true"></span>
+                    </div>
+                    <div class="chat-panel" id="chatPanel" inert>
+                        <div class="chat-panel-head">
+                            <span>Ask about Yash</span>
+                            <button type="button" id="chatClose" aria-label="Close chat">&times;</button>
+                        </div>
+                        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+                    </div>
+                </div>
+                <div class="hero-chat" id="heroChat" hidden>
+                    <div class="chat-suggestions">
+                        <button type="button" class="chat-suggestion">What has Yash built?</button>
+                        <button type="button" class="chat-suggestion">Robotics experience?</button>
+                        <button type="button" class="chat-suggestion">How do I reach Yash?</button>
+                    </div>
+                    <form class="chat-form" id="chatForm">
+                        <input type="text" id="chatInput" maxlength="300" autocomplete="off" placeholder="Ask me anything about Yash" aria-label="Ask a question about Yash">
+                        <button type="submit">Ask</button>
+                    </form>
+                    <p class="chat-note">AI answers from this website only, and can be wrong.</p>
                 </div>
             </div>
         </div>
@@ -231,9 +252,12 @@
             <div class="experience-timeline">
                 <div class="exp-item">
                     <div class="exp-header">
-                        <div>
-                            <h3>Incoming Flight Test Operations Engineering Intern</h3>
-                            <p class="exp-org">GE Aerospace | Victorville, CA</p>
+                        <div class="exp-id">
+                            <span class="exp-logo"><img src="logo-ge-aerospace.svg" alt="GE Aerospace logo"></span>
+                            <div>
+                                <h3>Incoming Flight Test Operations Engineering Intern</h3>
+                                <p class="exp-org">GE Aerospace | Victorville, CA</p>
+                            </div>
                         </div>
                         <p class="exp-date">Spring 2027</p>
                     </div>
@@ -241,9 +265,12 @@
 
                 <div class="exp-item">
                     <div class="exp-header">
-                        <div>
-                            <h3>Computer Vision Research Assistant</h3>
-                            <p class="exp-org">University of California, Riverside | Riverside, CA</p>
+                        <div class="exp-id">
+                            <span class="exp-logo"><img src="logo-ucr.svg" alt="UC Riverside logo"></span>
+                            <div>
+                                <h3>Computer Vision Research Assistant</h3>
+                                <p class="exp-org">University of California, Riverside | Riverside, CA</p>
+                            </div>
                         </div>
                         <p class="exp-date">Fall 2026 - Present</p>
                     </div>
@@ -255,9 +282,12 @@
 
                 <div class="exp-item">
                     <div class="exp-header">
-                        <div>
-                            <h3>Engineering Intern</h3>
-                            <p class="exp-org">End2End Manufacturing | Fremont, CA</p>
+                        <div class="exp-id">
+                            <span class="exp-logo exp-logo-dark"><img src="logo-e2e.png" alt="End2End Manufacturing logo"></span>
+                            <div>
+                                <h3>Engineering Intern</h3>
+                                <p class="exp-org">End2End Manufacturing | Fremont, CA</p>
+                            </div>
                         </div>
                         <p class="exp-date">Summer 2026</p>
                     </div>
@@ -270,9 +300,12 @@
 
                 <div class="exp-item exp-item-compact">
                     <div class="exp-header">
-                        <div>
-                            <h3>Full Stack Engineer Intern</h3>
-                            <p class="exp-org">Healveda Care | Remote | Internship</p>
+                        <div class="exp-id">
+                            <span class="exp-logo"><img src="logo-healveda.png" alt="Healveda Care logo"></span>
+                            <div>
+                                <h3>Full Stack Engineer Intern</h3>
+                                <p class="exp-org">Healveda Care | Remote | Internship</p>
+                            </div>
                         </div>
                         <p class="exp-date">Summer 2026</p>
                     </div>
@@ -284,9 +317,12 @@
 
                 <div class="exp-item exp-item-compact">
                     <div class="exp-header">
-                        <div>
-                            <h3>Robotics & Chess Coach</h3>
-                            <p class="exp-org">Safari Kid</p>
+                        <div class="exp-id">
+                            <span class="exp-logo exp-logo-text" aria-hidden="true">SK</span>
+                            <div>
+                                <h3>Robotics & Chess Coach</h3>
+                                <p class="exp-org">Safari Kid</p>
+                            </div>
                         </div>
                         <p class="exp-date">Summer 2025</p>
                     </div>
@@ -1173,5 +1209,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="chat.js?v=20261222"></script>
 </body>
 </html>
